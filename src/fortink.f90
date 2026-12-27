@@ -1,5 +1,5 @@
 module fortink
-    use, intrinsic :: iso_c_binding, only: c_float, c_double, c_int
+    use, intrinsic :: iso_c_binding, only: c_float, c_double
     use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
     implicit none
     private
