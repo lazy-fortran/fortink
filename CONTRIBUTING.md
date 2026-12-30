@@ -7,4 +7,4 @@ JavaScript implementation. Regenerate the leaf from its symbolic source. Do not
 edit generated expressions directly.
 
 Generate test inputs at runtime. Keep binary fixtures and build outputs out of
-Git. Use a resident `fo gremlin` development session for Fortran changes.
+Git. Run `fo test` for Fortran changes.
