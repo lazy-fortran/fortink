@@ -1,7 +1,7 @@
 name = "fortink-generate"
 version = "0.1.0"
 [dependencies]
-fortsym = { git = "https://github.com/lazy-fortran/fortsym", rev = "2dfc5a5de973fec028a744829f0f7012ff675290" }
+fortsym = { git = "https://github.com/lazy-fortran/fortsym", rev = "2c26b956835f5d4e74d2e56f25e2ff88b515c0c3" }
 [build]
 auto-executables = true
 [[executable]]
